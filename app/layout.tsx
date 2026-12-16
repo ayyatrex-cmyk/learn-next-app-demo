@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import {Schibsted_Grotesk , Martian_Mono} from "next/dist/compiled/@next/font/dist/google";
+import {
+  Schibsted_Grotesk,
+  Martian_Mono,
+} from "next/font/google";
 import "./globals.css";
 
 const schibstedGrotesk = Schibsted_Grotesk({
@@ -21,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${schibstedGrotesk.variable} ${martianMono.variable} min-h-screen antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

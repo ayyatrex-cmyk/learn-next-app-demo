@@ -2,7 +2,7 @@ import React from 'react';
 
 function Page(props) {
     return (
-        <div>Hello world!</div>
+        <h1>Hello world!</h1>
     );
 }
 
